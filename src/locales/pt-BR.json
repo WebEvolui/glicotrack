@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "GlicoTrack"
+  },
+  "nav": {
+    "dashboard": "Início",
+    "history": "Histórico",
+    "new": "Nova Leitura",
+    "settings": "Configurações"
+  },
+  "auth": {
+    "login": "Entrar",
+    "register": "Cadastrar",
+    "logout": "Sair",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome",
+    "noAccount": "Não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "signIn": "Entrar",
+    "signUp": "Criar conta"
+  },
+  "dashboard": {
+    "title": "Painel",
+    "lastReading": "Última leitura",
+    "average": "Média (7 dias)",
+    "noReadings": "Nenhuma leitura registrada",
+    "recentReadings": "Leituras recentes",
+    "last7days": "Últimos 7 dias",
+    "loading": "Carregando...",
+    "noChartData": "Sem dados para exibir"
+  },
+  "history": {
+    "title": "Histórico",
+    "noReadings": "Nenhuma leitura encontrada",
+    "loading": "Carregando...",
+    "total": "Total",
+    "average": "Média",
+    "minimum": "Mínimo",
+    "maximum": "Máximo",
+    "exportPdf": "Exportar PDF",
+    "pdf": {
+      "title": "Relatório de Glicemia",
+      "user": "Usuário",
+      "generatedAt": "Gerado em",
+      "dateTime": "Data / Hora",
+      "moment": "Momento",
+      "glucose": "Glicemia (mg/dL)",
+      "status": "Status"
+    }
+  },
+  "newReading": {
+    "title": "Nova Leitura",
+    "value": "Glicemia (mg/dL)",
+    "moment": "Momento",
+    "measuredAt": "Data e hora",
+    "notes": "Observações",
+    "save": "Salvar",
+    "moments": {
+      "fasting": "Jejum",
+      "pre_meal": "Pré-prandial",
+      "post_meal_1h": "1h pós-prandial",
+      "post_meal_2h": "2h pós-prandial",
+      "bedtime": "Ao deitar",
+      "random": "Avulso"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "thresholds": "Limites de alerta",
+    "hypo": "Hipoglicemia (abaixo de)",
+    "hyper": "Hiperglicemia (acima de)",
+    "fastingTarget": "Meta em jejum",
+    "fastingMin": "Mínimo",
+    "fastingMax": "Máximo",
+    "reminders": "Lembretes",
+    "save": "Salvar",
+    "language": "Idioma",
+    "langPt": "Português",
+    "langEn": "Inglês"
+  },
+  "status": {
+    "low": "Baixo",
+    "normal": "Normal",
+    "high": "Alto"
+  },
+  "chart": {
+    "label": "Glicemia (mg/dL)"
+  },
+  "alerts": {
+    "saved": "Leitura salva com sucesso.",
+    "hypo": "⚠ Atenção: {value} mg/dL está abaixo do limite de hipoglicemia ({threshold} mg/dL). Procure ajuda se necessário.",
+    "hyper": "Valor alto: {value} mg/dL está acima do limite de hiperglicemia ({threshold} mg/dL)."
+  }
+}

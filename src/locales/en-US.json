@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "GlicoTrack"
+  },
+  "nav": {
+    "dashboard": "Home",
+    "history": "History",
+    "new": "New Reading",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signIn": "Sign In",
+    "signUp": "Sign Up"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "lastReading": "Last reading",
+    "average": "Average (7 days)",
+    "noReadings": "No readings recorded",
+    "recentReadings": "Recent readings",
+    "last7days": "Last 7 days",
+    "loading": "Loading...",
+    "noChartData": "No data to display"
+  },
+  "history": {
+    "title": "History",
+    "noReadings": "No readings found",
+    "loading": "Loading...",
+    "total": "Total",
+    "average": "Average",
+    "minimum": "Minimum",
+    "maximum": "Maximum",
+    "exportPdf": "Export PDF",
+    "pdf": {
+      "title": "Glucose Report",
+      "user": "User",
+      "generatedAt": "Generated at",
+      "dateTime": "Date / Time",
+      "moment": "Moment",
+      "glucose": "Glucose (mg/dL)",
+      "status": "Status"
+    }
+  },
+  "newReading": {
+    "title": "New Reading",
+    "value": "Blood glucose (mg/dL)",
+    "moment": "Moment",
+    "measuredAt": "Date & time",
+    "notes": "Notes",
+    "save": "Save",
+    "moments": {
+      "fasting": "Fasting",
+      "pre_meal": "Pre-meal",
+      "post_meal_1h": "1h post-meal",
+      "post_meal_2h": "2h post-meal",
+      "bedtime": "Bedtime",
+      "random": "Random"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "thresholds": "Alert thresholds",
+    "hypo": "Hypoglycemia (below)",
+    "hyper": "Hyperglycemia (above)",
+    "fastingTarget": "Fasting target",
+    "fastingMin": "Minimum",
+    "fastingMax": "Maximum",
+    "reminders": "Reminders",
+    "save": "Save",
+    "language": "Language",
+    "langPt": "Portuguese",
+    "langEn": "English"
+  },
+  "status": {
+    "low": "Low",
+    "normal": "Normal",
+    "high": "High"
+  },
+  "chart": {
+    "label": "Glucose (mg/dL)"
+  },
+  "alerts": {
+    "saved": "Reading saved successfully.",
+    "hypo": "⚠ Warning: {value} mg/dL is below the hypoglycemia threshold ({threshold} mg/dL). Seek help if needed.",
+    "hyper": "High value: {value} mg/dL is above the hyperglycemia threshold ({threshold} mg/dL)."
+  }
+}
